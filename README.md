@@ -1,6 +1,8 @@
 ### Hi, I'm Casey 👋
 I keep asking data annoying questions until it answers. Then I teach AI agents to do the boring parts.
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-mei-page/)
+
 <table>
 <tr><th></th><th>Project</th><th>What it answers</th></tr>
 <tr>
@@ -19,5 +21,3 @@ I keep asking data annoying questions until it answers. Then I teach AI agents t
 <td>AI agents that prep job applications overnight</td>
 </tr>
 </table>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-mei-page/)
