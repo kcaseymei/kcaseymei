@@ -1,7 +1,5 @@
 ### Hi, I'm Casey 👋
-Data analyst / scientist. I turn product data into decisions: churn, experiments, marketing measurement.  
-I also build AI agents that automate my own workflows.  
-📍 Open to data roles in the US.
+I keep asking data annoying questions until it answers. Then I teach AI agents to do the boring parts.
 
 <table>
 <tr><th></th><th>Project</th><th>What it answers</th></tr>
@@ -17,7 +15,7 @@ I also build AI agents that automate my own workflows.
 </tr>
 <tr>
 <td><a href="https://github.com/kici-studio/job-nightshift"><img src="assets/nightshift.png" alt="Doodle: agents search, screen and prepare at night; you approve in the morning" width="200"></a></td>
-<td><a href="https://github.com/kici-studio/job-nightshift">job-nightshift</a> <em>(in development)</em></td>
+<td><a href="https://github.com/kici-studio/job-nightshift">job-nightshift</a></td>
 <td>AI agents that prep job applications overnight</td>
 </tr>
 </table>
