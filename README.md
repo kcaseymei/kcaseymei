@@ -1,5 +1,7 @@
 ### Hi, I'm Casey 👋
-Data analyst / scientist. I turn product data into decisions.
+Data analyst / scientist. I turn product data into decisions: churn, experiments, marketing measurement.  
+I also build AI agents that automate my own workflows.  
+📍 Open to data roles in the US.
 
 | Project | What it answers |
 |---|---|
