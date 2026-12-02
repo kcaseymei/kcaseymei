@@ -1,6 +1,9 @@
 ### Hi, I'm Casey 👋
 I keep asking data annoying questions until it answers. Then I teach AI agents to do the boring parts.
 
+🛠️ **Now:** building [job-nightshift](https://github.com/kici-studio/job-nightshift), an AI night shift for my own job hunt.  
+🧰 **Tools:** Python · SQL · PostgreSQL · DuckDB · dbt · pandas · scikit-learn · Streamlit · experiment design · Claude Code and Codex agents
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-mei-page/)
 
 <table>
