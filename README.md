@@ -3,7 +3,7 @@
 
 I'm a data analyst who's into growth questions. I love putting new AI agent features to work in my own workflow, so I spend less time on busywork and more time getting the answer right. I dig in with SQL and Python, and show what I find in Tableau and Power BI. I'm always tinkering with my agent workflows. Some have already grown into tools I ship, and I'm exploring building my own product down the road.
 
-🧰 **Tools:** SQL · Python · Excel · PostgreSQL · DuckDB · dbt · pandas · Tableau · Power BI · Git & GitHub Actions · Claude Code · MCP
+**Analysis** SQL, Python, dbt · **Visuals** Tableau, Power BI · **Agents** Claude Code, MCP, GitHub Actions
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-mei-page/)
 
