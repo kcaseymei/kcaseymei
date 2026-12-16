@@ -12,13 +12,11 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 <table>
 <tr>
 <td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><img src="assets/growth-proposal.png" alt="Doodle: Casey follows a buyer path from ad to paywall, with one happy and one unhappy review" width="200"></a></td>
-<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Growth proposal: an AI recorder</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a></td>
-<td>How do you turn buyers into payers? I walked the buying path myself, sorted 5,967 reviews and posts (rules first, then AI), and found the buyers closest to paying. Then I sized four fixes and planned a test judged on money per buyer, not sign-ups.</td>
+<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Growth proposal: an AI recorder</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a><br>How do you turn buyers into payers? I walked the buying path myself, sorted 5,967 reviews and posts (rules first, then AI), and found the buyers closest to paying. Then I sized four fixes and planned a test judged on money per buyer, not sign-ups.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/kcaseymei/kkbox-retention-analytics"><img src="assets/kkbox.png" alt="Doodle: a listener with headphones near an exit door" width="200"></a></td>
-<td><a href="https://github.com/kcaseymei/kkbox-retention-analytics"><b>KKBox retention</b></a> · <a href="https://kcaseymei.github.io/kkbox-retention-analytics/">dashboard</a></td>
-<td>Who's about to cancel, and who's worth a call when you can only call a few? Built on about 444M rows of KKBox data.</td>
+<td><a href="https://github.com/kcaseymei/kkbox-retention-analytics"><b>KKBox retention</b></a> · <a href="https://kcaseymei.github.io/kkbox-retention-analytics/">dashboard</a><br>Who's about to cancel, and who's worth a call when you can only call a few? Built on about 444M rows of KKBox data.</td>
 </tr>
 </table>
 
@@ -27,12 +25,10 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 <table>
 <tr>
 <td><a href="https://kcaseymei.github.io/tossover/"><img src="assets/tossover.png" alt="Doodle: Casey boxes an email on screen, adds a note, and a paper plane carries it to an AI chat" width="200"></a></td>
-<td><a href="https://kcaseymei.github.io/tossover/"><b>TossOver</b></a> · <a href="https://github.com/kcaseymei/tossover">repo</a></td>
-<td>Box part of your screen, add a note, hand it to your AI agent. A free Mac menu-bar app.</td>
+<td><a href="https://kcaseymei.github.io/tossover/"><b>TossOver</b></a> · <a href="https://github.com/kcaseymei/tossover">repo</a><br>Box part of your screen, add a note, hand it to your AI agent. A free Mac menu-bar app.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/kcaseymei/entitysync-crm-reconciliation"><img src="assets/entitysync.png" alt="Doodle: five messy CRM records grouped into two customers" width="200"></a></td>
-<td><a href="https://github.com/kcaseymei/entitysync-crm-reconciliation"><b>EntitySync</b></a></td>
-<td>Are these messy CRM records the same customer? It matches them, and nothing gets written until a person says yes.</td>
+<td><a href="https://github.com/kcaseymei/entitysync-crm-reconciliation"><b>EntitySync</b></a><br>Are these messy CRM records the same customer? It matches them, and nothing gets written until a person says yes.</td>
 </tr>
 </table>
