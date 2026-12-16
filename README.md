@@ -11,9 +11,9 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 
 <table>
 <tr>
-<td width="200"></td>
-<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Pocket growth proposal</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a></td>
-<td>People love the device but skip Pro. Why? I read 5,967 reviews and posts and walked the buying path myself to find out.</td>
+<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><img src="assets/growth-proposal.png" alt="Doodle: Casey follows a buyer path from ad to paywall, with one happy and one unhappy review" width="200"></a></td>
+<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Growth proposal: an AI recorder</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a></td>
+<td>How do you turn buyers into payers? I walked the buying path myself, sorted 5,967 reviews and posts (rules first, then AI), and found the buyers closest to paying. Then I sized four fixes and planned a test judged on money per buyer, not sign-ups.</td>
 </tr>
 <tr>
 <td><a href="https://github.com/kcaseymei/kkbox-retention-analytics"><img src="assets/kkbox.png" alt="Doodle: a listener with headphones near an exit door" width="200"></a></td>
