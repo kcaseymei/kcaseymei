@@ -26,7 +26,7 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 
 <table>
 <tr>
-<td width="200"></td>
+<td><a href="https://kcaseymei.github.io/tossover/"><img src="assets/tossover.png" alt="Doodle: Casey boxes an email on screen, adds a note, and a paper plane carries it to an AI chat" width="200"></a></td>
 <td><a href="https://kcaseymei.github.io/tossover/"><b>TossOver</b></a> · <a href="https://github.com/kcaseymei/tossover">repo</a></td>
 <td>Box part of your screen, add a note, hand it to your AI agent. A free Mac menu-bar app.</td>
 </tr>
