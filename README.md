@@ -8,7 +8,7 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 <table>
 <tr><td><b>Analysis</b></td><td>SQL · Python · dbt</td></tr>
 <tr><td><b>Visuals</b></td><td>Tableau · Power BI</td></tr>
-<tr><td><b>Agents</b></td><td>Claude Code · MCP · GitHub Actions</td></tr>
+<tr><td><b>Agents</b></td><td>Claude Code · Codex · MCP · GitHub Actions</td></tr>
 </table>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/casey-mei-page/)
@@ -17,7 +17,7 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 
 <table>
 <tr>
-<td width="210"><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><img src="assets/growth-proposal-v2.png" alt="Doodle: Casey follows a buyer path from ad to paywall, with one happy and one unhappy review" width="200"></a></td>
+<td width="210"><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><img src="assets/growth-proposal-v3.png" alt="Doodle: Casey follows a buyer path from ad to paywall, with one happy and one unhappy review" width="200"></a></td>
 <td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Growth proposal: an AI recorder</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a><br>How do you turn one-time buyers into subscribers? I walked the buying path and sorted 5,967 reviews and posts. The paywall's bigger problem wasn't price. It was broken expectations, which came up twice as often. I proposed four fixes and a test judged on revenue per buyer, not sign-ups.</td>
 </tr>
 <tr>
