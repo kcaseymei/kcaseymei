@@ -16,7 +16,7 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 <table>
 <tr>
 <td width="210"><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><img src="assets/growth-proposal-v2.png" alt="Doodle: Casey follows a buyer path from ad to paywall, with one happy and one unhappy review" width="200"></a></td>
-<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Growth proposal: an AI recorder</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a><br>You buy the recorder, then find out the features you expected need a subscription. In posts about the paywall, that surprise came up twice as often as price. I walked the buying path, sorted 5,967 reviews and posts, then recommended four fixes and designed a test judged on revenue per buyer, not sign-ups.</td>
+<td><a href="https://kcaseymei.github.io/pocket-growth-proposal/"><b>Growth proposal: an AI recorder</b></a> · <a href="https://github.com/kcaseymei/pocket-growth-proposal">repo</a><br>How do you turn one-time buyers into loyal subscribers when the paywall catches them off guard? In posts about the paywall, surprise came up twice as often as price. I walked the buying path, sorted 5,967 reviews and posts, then recommended four fixes and designed a test judged on revenue per buyer, not sign-ups.</td>
 </tr>
 <tr>
 <td width="210"><a href="https://github.com/kcaseymei/kkbox-retention-analytics"><img src="assets/kkbox-v3.png" alt="Doodle: Casey with headphones near an exit door" width="200"></a></td>
