@@ -29,7 +29,7 @@ I'm a data analyst who's into growth questions. I love putting new AI agent feat
 <table>
 <tr>
 <td width="210"><a href="https://kcaseymei.github.io/how-i-work-with-ai-agents/"><img src="assets/agent-workflow.png" alt="Doodle: a loop around Casey: agents work, AI checks, I decide, new rule" width="200"></a></td>
-<td><a href="https://kcaseymei.github.io/how-i-work-with-ai-agents/"><b>How I work with AI agents</b></a> · <a href="https://github.com/kcaseymei/how-i-work-with-ai-agents">repo</a><br>One rulebook and one set of skills shared by every agent across 5 projects. Agents do the work, a second model checks it, every failure gets a root cause, and I make the key calls. Click through one real experiment, and one fix that looked done but wasn't.</td>
+<td><a href="https://kcaseymei.github.io/how-i-work-with-ai-agents/"><b>How I work with AI agents</b></a> · <a href="https://github.com/kcaseymei/how-i-work-with-ai-agents">repo</a><br>One rulebook and one set of skills shared by every agent across 5 projects. Agents do the work, a second model checks it, every logged failure gets tagged by cause, and I make the key calls. Click through one real experiment, and one fix that looked done but wasn't.</td>
 </tr>
 <tr>
 <td width="210"><a href="https://kcaseymei.github.io/tossover/"><img src="assets/tossover-v2.png" alt="Doodle: Casey boxes an email on screen, adds a note, and a paper plane carries it to an AI chat" width="200"></a></td>
