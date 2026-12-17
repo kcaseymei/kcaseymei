@@ -1,3 +1,5 @@
+<img align="right" src="assets/casey-loop.svg" alt="Cartoon of Casey, blinking and waving" width="140">
+
 ### Hi, I'm Casey 👋
 **Data Analyst · Product Analytics & BI**
 

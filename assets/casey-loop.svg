@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Casey's cartoon avatar, blinking and waving">
+<style>
+.o{animation:o 8s infinite}.s{opacity:0;animation:s 8s infinite}
+@keyframes o{0%,30%,32.5%,78%,80.5%,100%{opacity:1}30.5%,32%,78.5%,80%{opacity:0}}
+@keyframes s{0%,30%,32.5%,78%,80.5%,100%{opacity:0}30.5%,32%,78.5%,80%{opacity:1}}
+.arm{opacity:0;transform-origin:46px 186px;animation:w 8s ease-in-out infinite}
+@keyframes w{0%,44%{opacity:0;transform:rotate(10deg)}46%{opacity:1;transform:rotate(0)}50%{transform:rotate(-18deg)}54%{transform:rotate(8deg)}58%{transform:rotate(-14deg)}62%{transform:rotate(4deg)}65%{opacity:1;transform:rotate(0)}67%,100%{opacity:0;transform:rotate(10deg)}}
+@media (prefers-reduced-motion:reduce){.o,.s,.arm{animation:none}}
+</style>
+<g stroke="#1d1d1f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M44 186 C26 170 34 150 26 130 C16 100 30 46 74 30 C114 16 164 32 172 80 C180 116 170 140 176 160 C182 176 168 190 154 186 C136 170 132 130 130 104 L72 104 C70 136 66 176 44 186 Z" fill="#8b1a1a"/>
+<path d="M52 200 C54 168 78 154 100 154 C122 154 146 168 148 200 Z" fill="#cfe0f7"/><rect x="89" y="136" width="22" height="24" fill="#fddcb5"/>
+<ellipse cx="100" cy="106" rx="50" ry="46" fill="#fddcb5"/>
+<path d="M50 104 C50 62 84 42 118 48 C144 54 156 76 152 100 C138 82 116 66 84 64 C72 78 62 92 50 104 Z" fill="#8b1a1a"/>
+</g>
+<rect x="122" y="58" width="22" height="9" rx="4" fill="#ffd27a" stroke="#1d1d1f" stroke-width="3" transform="rotate(-24 133 62)"/>
+<path d="M92 128 q9 9 18 0" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round" fill="none"/>
+<ellipse cx="70" cy="124" rx="9" ry="6" fill="#f4a3a3"/><ellipse cx="132" cy="124" rx="9" ry="6" fill="#f4a3a3"/>
+<g class="o"><circle cx="84" cy="108" r="6.5" fill="#1d1d1f"/><circle cx="118" cy="108" r="6.5" fill="#1d1d1f"/><circle cx="86" cy="106" r="2" fill="#fff"/><circle cx="120" cy="106" r="2" fill="#fff"/></g>
+<g class="s" stroke="#1d1d1f" stroke-width="5" stroke-linecap="round" fill="none"><path d="M76 110 q8 -8 16 0"/><path d="M110 110 q8 -8 16 0"/></g>
+<g class="arm" stroke="#1d1d1f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><path d="M50 190 C40 176 32 162 28 150" fill="none"/><path d="M14 146 C10 132 14 118 22 116 C26 108 34 108 36 116 C42 112 48 118 44 128 C46 138 40 148 30 150 C22 152 16 150 14 146 Z" fill="#fddcb5"/></g>
+</svg>
